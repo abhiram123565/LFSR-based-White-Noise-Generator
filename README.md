@@ -34,10 +34,10 @@ A breadboard-based hardware audio synthesizer built using an 8-bit Linear Feedba
    Buffers and amplifies the weak logic-level waveform to a speaker-level signal.
 
 6. **Authors**
-   Abhiram
-   Akshay
-   Mariyam
-   Mayukha
+   Abhiram,
+   Akshay,
+   Mariyam,
+   Mayukha,
 
 
    
